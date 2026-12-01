@@ -73,8 +73,8 @@ Common commands:
 ```bash
 H=.cursor/skills/verify-glasspainting/scripts/control-glasspainting
 $H get /                              # HTML to stdout
-$H screenshot / artifacts/homepage/hero.png
-$H screenshot /areas/braselton-ga/ artifacts/areas/braselton.png
+$H screenshot / homepage/hero.png
+$H screenshot /areas/braselton-ga/ areas/braselton.png
 $H assert-contains / "Residential House Painting in Braselton, Georgia"
 $H assert-contains /areas/braselton-ga/ "House Painters in Braselton, Georgia"
 ```
